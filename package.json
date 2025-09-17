@@ -1,0 +1,50 @@
+{
+  "name": "laravel-collection-js",
+  "version": "1.0.0",
+  "description": "Laravel Collection methods for JavaScript/TypeScript - Filter, map, and manipulate arrays with familiar Laravel syntax",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "laravel",
+    "collection",
+    "javascript",
+    "typescript",
+    "array",
+    "filter",
+    "where",
+    "whereIn",
+    "functional",
+    "php",
+    "eloquent"
+  ],
+  "author": "Ricardo Tulio",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ricardotulio/laravel-collection-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ricardotulio/laravel-collection-js/issues"
+  },
+  "homepage": "https://github.com/ricardotulio/laravel-collection-js#readme",
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^11.1.5",
+    "@types/jest": "^29.5.8",
+    "jest": "^29.7.0",
+    "rollup": "^4.6.1",
+    "ts-jest": "^29.1.1",
+    "tslib": "^2.8.1",
+    "typescript": "^5.2.2"
+  }
+}
